@@ -226,11 +226,11 @@ wheels = [
 
 [[package]]
 name = "human-readable"
-version = "2.0.3"
+version = "2.1.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/6c/14/d066bb51de047dd387f865ac936edd6b7859b96423a125f5bbb0673a9ac4/human_readable-2.0.3.tar.gz", hash = "sha256:3f811fd56ee8669572cb2ec9f852b53ee0700748e53c3695731ffd9ab4fc524b", size = 113593, upload-time = "2026-04-24T07:34:25.871Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2a/b4/f7a5407b755cd106ced516b4b3626c264895f70144b8090994c9c4119199/human_readable-2.1.0.tar.gz", hash = "sha256:5cf9bd572aae903a4d64438be256177ee1ecc62f050af97f7ce2f5fa0d24d75d", size = 114263, upload-time = "2026-12-17T19:04:32.672Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ba/1a/2b2398089ba316454225d90e741774e631679c1b883935e867e8da0d9a40/human_readable-2.0.3-py3-none-any.whl", hash = "sha256:ab1422ab5103a8e5a9b55aabb95d407e0bfce54c167218a29203914e56f8df53", size = 120150, upload-time = "2026-04-24T07:34:24.049Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/72/23cc3473d8b76e29afa0505f770e2a8f5b578646ca1187f73a0557c12fe1/human_readable-2.1.0-py3-none-any.whl", hash = "sha256:88e22c28a6c3980634c2af9a73a11b1b01a907a717e7db7c37e0e1f8a2d20cb1", size = 120301, upload-time = "2026-12-17T19:04:31.508Z" },
 ]
 
 [[package]]
